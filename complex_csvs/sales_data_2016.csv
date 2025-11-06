@@ -1,0 +1,48 @@
+Month,Region,Channel,Category,Units Sold,Unit Price ($),Revenue ($),Expense Type,Fixed Cost ($),Variable Cost ($),Expenses ($)
+Month 1,West,Wholesale,Product Sales,248,139.14,34507.53,Utilities,4537,2814.41,7351.41
+Month 1,North,Wholesale,Consulting,212,78.61,16664.65,Supplies,1226,3150.84,4376.84
+Month 1,East,Retail,Subscription,200,65.41,13082.99,Rent,3908,1208.63,5116.63
+Month 1,South,Online,Consulting,203,156.56,31781.84,Rent,2761,2169.43,4930.43
+Month 2,West,Retail,Service Income,444,30.88,13712.83,Supplies,2481,12845.48,15326.48
+Month 2,North,Online,Service Income,127,82.8,10515.95,Rent,3701,2443.31,6144.31
+Month 2,South,Wholesale,Consulting,391,23.25,9091.7,Utilities,1737,2563.16,4300.16
+Month 2,West,Online,Service Income,115,80.59,9268.4,Salaries,4217,1080.59,5297.59
+Month 2,South,Wholesale,Consulting,64,189.16,12106.53,Supplies,4154,386.15,4540.15
+Month 3,East,Retail,Subscription,166,197.29,32750.49,Salaries,1939,4278.6,6217.6
+Month 3,West,Retail,Consulting,451,148.88,67143.69,Utilities,2382,5362.14,7744.14
+Month 3,West,Retail,Consulting,482,116.97,56379.37,Rent,2511,10134.6,12645.6
+Month 3,West,Wholesale,Subscription,235,186.19,43753.93,Salaries,2482,6187.71,8669.71
+Month 3,East,Online,Subscription,251,44.59,11193.34,Utilities,4287,2544.89,6831.89
+Month 4,North,Retail,Product Sales,430,133.09,57228.9,Utilities,4134,6875.04,11009.04
+Month 4,West,Retail,Subscription,240,97.52,23404.71,Rent,2924,2960.08,5884.08
+Month 4,East,Online,Service Income,205,195.96,40172.54,Utilities,3771,3521.87,7292.87
+Month 4,East,Wholesale,Consulting,386,138.98,53645.76,Marketing,4351,10522.93,14873.93
+Month 4,North,Online,Subscription,73,170.04,12412.78,Utilities,2256,1297.04,3553.04
+Month 5,South,Wholesale,Subscription,332,193.15,64126.58,Utilities,4320,5610.38,9930.38
+Month 5,North,Online,Product Sales,233,113.5,26446.34,Utilities,2615,6256.83,8871.83
+Month 5,East,Online,Product Sales,206,48.88,10070.21,Rent,1072,5374.48,6446.48
+Month 6,West,Online,Product Sales,98,147.21,14426.69,Marketing,4773,820.44,5593.44
+Month 6,West,Online,Subscription,400,195.65,78261.39,Salaries,3628,10457.05,14085.05
+Month 6,South,Online,Consulting,254,114.53,29090.27,Supplies,1469,4864.28,6333.28
+Month 7,East,Online,Product Sales,332,90.86,30166.7,Rent,3553,5470.58,9023.58
+Month 7,South,Retail,Product Sales,223,187.02,41704.64,Rent,4743,1749.98,6492.98
+Month 7,South,Wholesale,Product Sales,55,43.61,2398.4,Supplies,1792,1148.22,2940.22
+Month 7,North,Online,Subscription,147,122.85,18059.21,Salaries,1829,2870.25,4699.25
+Month 7,North,Online,Subscription,271,39.74,10769.45,Supplies,2868,6924.05,9792.05
+Month 8,West,Retail,Service Income,349,47.67,16636.93,Salaries,4886,5179.71,10065.71
+Month 8,East,Wholesale,Service Income,143,54.94,7856.03,Utilities,3323,3104.86,6427.86
+Month 8,East,Wholesale,Consulting,419,96.61,40478.51,Supplies,3047,2426.24,5473.24
+Month 8,West,Online,Product Sales,271,138.62,37565.97,Salaries,1004,5440.92,6444.92
+Month 9,West,Online,Consulting,271,125.8,34092.13,Marketing,3884,3714.23,7598.23
+Month 9,West,Online,Service Income,236,44.35,10467.2,Marketing,3057,2109.82,5166.82
+Month 10,West,Retail,Product Sales,294,111.47,32773.33,Rent,2511,3214.48,5725.48
+Month 10,East,Online,Subscription,399,161.84,64573.73,Rent,1926,4791.64,6717.64
+Month 10,North,Online,Consulting,173,178.12,30815.26,Supplies,4174,941.15,5115.15
+Month 10,West,Retail,Product Sales,406,192.16,78017.22,Utilities,4919,5597.9,10516.9
+Month 11,North,Retail,Service Income,69,72.31,4989.15,Marketing,3811,1979.27,5790.27
+Month 11,East,Retail,Consulting,388,131.89,51171.87,Rent,3088,6869.67,9957.67
+Month 11,South,Retail,Product Sales,266,58.8,15642.13,Marketing,2055,1625.62,3680.62
+Month 11,South,Retail,Product Sales,73,192.21,14031.43,Supplies,4732,643.28,5375.28
+Month 12,West,Retail,Service Income,283,116.71,33030.06,Utilities,3827,8243.18,12070.18
+Month 12,South,Wholesale,Product Sales,463,38.89,18007.93,Marketing,4966,7682.26,12648.26
+Month 12,West,Online,Service Income,105,131.48,13805.62,Rent,1052,2675.66,3727.66

@@ -1,0 +1,48 @@
+Month,Region,Channel,Category,Units Sold,Unit Price ($),Revenue ($),Expense Type,Fixed Cost ($),Variable Cost ($),Expenses ($)
+Month 1,East,Wholesale,Service Income,93,59.9,5570.41,Salaries,3883,1694.59,5577.59
+Month 1,North,Retail,Service Income,329,135.74,44658.37,Marketing,2276,9067.96,11343.96
+Month 1,South,Wholesale,Product Sales,304,26.02,7911.54,Utilities,1088,4601.78,5689.78
+Month 1,East,Wholesale,Service Income,302,99.66,30098.2,Supplies,1688,8596.57,10284.57
+Month 2,East,Retail,Product Sales,130,84.42,10975.19,Salaries,2410,1453.04,3863.04
+Month 2,North,Wholesale,Subscription,426,53.66,22860.31,Supplies,2293,9137.11,11430.11
+Month 2,East,Online,Subscription,386,105.12,40575.8,Supplies,3336,9319.96,12655.96
+Month 2,West,Online,Subscription,204,115.83,23628.68,Rent,2726,5933.0,8659.0
+Month 2,South,Online,Service Income,411,120.37,49471.74,Utilities,1922,5748.3,7670.3
+Month 3,East,Online,Product Sales,390,160.76,62695.54,Utilities,3908,3860.91,7768.91
+Month 3,South,Online,Product Sales,148,185.2,27410.21,Salaries,4552,1089.33,5641.33
+Month 4,South,Online,Subscription,55,70.86,3897.48,Salaries,1878,688.12,2566.12
+Month 4,West,Wholesale,Consulting,111,103.58,11496.96,Rent,1128,3137.22,4265.22
+Month 4,East,Online,Service Income,63,24.65,1552.92,Rent,1622,1295.13,2917.13
+Month 4,West,Retail,Subscription,62,150.48,9329.7,Salaries,2908,1343.4,4251.4
+Month 5,East,Online,Subscription,365,127.83,46657.82,Marketing,1531,9675.37,11206.37
+Month 5,North,Online,Service Income,457,106.42,48635.18,Salaries,1834,12385.06,14219.06
+Month 5,South,Wholesale,Service Income,222,170.51,37853.83,Rent,3879,2195.61,6074.61
+Month 5,South,Online,Product Sales,449,53.3,23932.02,Rent,1576,4763.32,6339.32
+Month 6,North,Online,Product Sales,255,127.59,32536.05,Salaries,3036,4658.1,7694.1
+Month 6,West,Online,Consulting,423,124.58,52695.74,Supplies,2120,8255.54,10375.54
+Month 6,North,Retail,Consulting,178,21.35,3799.79,Utilities,1111,4132.92,5243.92
+Month 7,North,Wholesale,Subscription,74,72.31,5350.75,Rent,1927,1761.88,3688.88
+Month 7,East,Online,Consulting,289,121.13,35007.27,Salaries,2747,4181.23,6928.23
+Month 7,North,Online,Subscription,297,77.36,22976.28,Supplies,4944,5326.39,10270.39
+Month 7,West,Online,Subscription,261,107.6,28083.81,Utilities,2495,4624.93,7119.93
+Month 7,South,Wholesale,Subscription,146,95.73,13976.16,Supplies,1268,2767.27,4035.27
+Month 8,South,Retail,Service Income,500,96.85,48422.9,Salaries,4847,14875.39,19722.39
+Month 8,North,Retail,Product Sales,266,171.56,45634.07,Supplies,3445,6979.11,10424.11
+Month 8,West,Online,Consulting,71,168.7,11977.64,Marketing,3224,1804.28,5028.28
+Month 9,East,Online,Consulting,445,96.35,42877.51,Supplies,4773,9055.23,13828.23
+Month 9,South,Retail,Service Income,168,82.84,13917.42,Salaries,4970,1587.19,6557.19
+Month 9,West,Retail,Consulting,328,91.58,30038.75,Supplies,1753,7825.37,9578.37
+Month 9,West,Retail,Consulting,307,134.55,41307.35,Supplies,3433,5747.31,9180.31
+Month 10,North,Wholesale,Service Income,216,68.97,14898.18,Utilities,3541,5451.55,8992.55
+Month 10,West,Online,Product Sales,424,92.22,39103.34,Supplies,1488,9885.2,11373.2
+Month 10,South,Wholesale,Product Sales,485,88.93,43132.15,Salaries,2686,14217.38,16903.38
+Month 10,West,Retail,Subscription,339,131.53,44589.48,Marketing,3226,4452.02,7678.02
+Month 11,West,Wholesale,Product Sales,483,118.44,57205.72,Marketing,2721,7966.04,10687.04
+Month 11,North,Wholesale,Product Sales,309,21.57,6666.65,Utilities,2749,7080.81,9829.81
+Month 11,North,Wholesale,Subscription,429,141.63,60758.44,Supplies,1394,9996.84,11390.84
+Month 11,West,Wholesale,Product Sales,500,73.07,36536.86,Rent,1252,14635.36,15887.36
+Month 11,West,Wholesale,Consulting,95,92.52,8789.59,Salaries,4709,1118.74,5827.74
+Month 12,North,Online,Consulting,80,68.79,5503.38,Marketing,2292,1752.64,4044.64
+Month 12,South,Retail,Service Income,157,59.39,9324.53,Supplies,2709,2905.37,5614.37
+Month 12,East,Retail,Consulting,496,173.39,86000.56,Utilities,4493,12297.45,16790.45
+Month 12,West,Retail,Service Income,322,78.38,25238.15,Marketing,3675,9091.33,12766.33

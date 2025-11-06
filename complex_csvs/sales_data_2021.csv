@@ -1,0 +1,41 @@
+Month,Region,Channel,Category,Units Sold,Unit Price ($),Revenue ($),Expense Type,Fixed Cost ($),Variable Cost ($),Expenses ($)
+Month 1,East,Retail,Consulting,260,148.02,38484.05,Rent,4204,3009.01,7213.01
+Month 1,North,Retail,Consulting,257,143.24,36812.02,Marketing,2986,4044.89,7030.89
+Month 1,West,Retail,Service Income,90,198.56,17870.6,Marketing,1422,2687.07,4109.07
+Month 2,South,Retail,Subscription,295,44.96,13263.59,Rent,4602,6599.19,11201.19
+Month 2,East,Wholesale,Service Income,75,112.78,8458.23,Supplies,1267,1861.04,3128.04
+Month 2,East,Online,Consulting,465,191.41,89007.65,Marketing,2839,4607.4,7446.4
+Month 3,East,Online,Product Sales,367,89.49,32843.33,Utilities,4799,6047.66,10846.66
+Month 3,East,Online,Service Income,470,64.11,30130.57,Utilities,3199,5214.26,8413.26
+Month 3,North,Wholesale,Consulting,80,40.63,3250.29,Rent,4481,1459.0,5940.0
+Month 3,North,Retail,Consulting,424,135.66,57518.36,Rent,1774,8416.7,10190.7
+Month 4,East,Retail,Subscription,448,36.07,16160.3,Salaries,2812,10985.65,13797.65
+Month 4,South,Online,Product Sales,159,92.28,14673.3,Salaries,3380,4000.25,7380.25
+Month 4,South,Retail,Service Income,54,77.91,4207.1,Rent,2186,1140.7,3326.7
+Month 4,West,Wholesale,Service Income,491,149.65,73478.37,Rent,3050,4366.93,7416.93
+Month 4,West,Online,Product Sales,341,85.88,29286.28,Utilities,4989,7005.61,11994.61
+Month 5,West,Wholesale,Subscription,485,91.4,44328.92,Rent,4902,9072.23,13974.23
+Month 5,East,Online,Consulting,356,54.73,19482.22,Supplies,2081,2779.8,4860.8
+Month 5,East,Retail,Consulting,287,179.41,51491.37,Marketing,4376,7762.09,12138.09
+Month 6,East,Online,Consulting,142,28.95,4111.4,Salaries,2973,1899.41,4872.41
+Month 6,East,Retail,Consulting,391,171.71,67136.7,Supplies,1745,2028.67,3773.67
+Month 7,East,Retail,Subscription,302,192.07,58004.21,Supplies,2631,7241.52,9872.52
+Month 7,West,Online,Product Sales,68,64.34,4374.79,Marketing,1403,1787.38,3190.38
+Month 8,North,Wholesale,Subscription,109,174.97,19071.21,Marketing,2583,1118.54,3701.54
+Month 8,West,Online,Service Income,141,189.6,26733.06,Rent,1835,1355.55,3190.55
+Month 8,North,Online,Product Sales,401,64.93,26038.22,Utilities,3728,2754.66,6482.66
+Month 8,South,Wholesale,Service Income,208,50.75,10555.76,Salaries,3940,3288.12,7228.12
+Month 9,West,Online,Service Income,199,50.51,10051.6,Rent,1790,5949.24,7739.24
+Month 9,North,Online,Product Sales,82,189.49,15537.91,Marketing,4947,525.46,5472.46
+Month 9,South,Retail,Subscription,338,139.78,47246.46,Marketing,4937,2864.49,7801.49
+Month 10,North,Wholesale,Consulting,206,54.38,11201.92,Marketing,3835,5750.11,9585.11
+Month 10,West,Online,Product Sales,399,196.04,78221.58,Supplies,3832,11211.22,15043.22
+Month 11,West,Wholesale,Consulting,339,148.44,50319.72,Supplies,3015,5051.43,8066.43
+Month 11,West,Wholesale,Service Income,402,59.97,24107.77,Supplies,2108,4893.2,7001.2
+Month 11,North,Wholesale,Service Income,153,22.89,3502.36,Utilities,3663,3759.99,7422.99
+Month 11,South,Online,Service Income,99,97.26,9628.9,Supplies,3479,768.6,4247.6
+Month 11,East,Wholesale,Subscription,388,72.12,27981.18,Marketing,4851,7723.21,12574.21
+Month 12,South,Online,Subscription,87,138.47,12046.77,Supplies,4794,1344.76,6138.76
+Month 12,East,Retail,Service Income,166,78.75,13072.72,Supplies,3756,849.22,4605.22
+Month 12,South,Online,Consulting,455,93.36,42480.41,Utilities,3590,4983.77,8573.77
+Month 12,North,Wholesale,Consulting,118,171.0,20177.49,Utilities,2953,1243.74,4196.74
